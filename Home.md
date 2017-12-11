@@ -34,6 +34,6 @@ subconscious bias when evaluating everyone's coding submissions. Thank you!
 
 ## Submitting the exercise
 
-After you've spent 2 hours on your exercise, please zip up the whole directory
-(including the `.git` dir w/ your commit history) and email it to
+After you've spent 2 hours on your exercise, please run the `lein submit` task to
+zip up your project and then attach the resulting zip file to an email to
 `chris@democracy.works`.
