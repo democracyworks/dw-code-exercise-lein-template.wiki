@@ -31,9 +31,3 @@ your global name and email values on your commits. But please do not include
 other identifying information in your code, commit messages, UI strings, etc.
 This is an important part of our evaluation process and helps us mitigate
 subconscious bias when evaluating everyone's coding submissions. Thank you!
-
-## Submitting the exercise
-
-After you've spent 2 hours on your exercise, please run the `lein submit` task to
-zip up your project and then attach the resulting zip file to an email to
-`chris@democracy.works`.
