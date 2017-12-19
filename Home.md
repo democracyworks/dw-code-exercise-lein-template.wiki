@@ -9,6 +9,9 @@ To complete this coding exercise:
 [Leiningen](https://leiningen.org) (if you haven't already).
     1. On macOS this is most easily accomplished via running `brew install
     leiningen` (you must have [Homebrew](https://brew.sh) installed, though).
+    1. If you already have Leiningen installed, make sure you've upgraded to version
+    2.8.1 (with `lein upgrade`). Version 2.8.0 had bugs that prohibit many Leiningen
+    plugins from working, including one used by the project.
 1. Run `lein new dw-code-exercise my-exercise`.
 1. Run `cd my-exercise` and follow the instructions printed out by the
 `lein new ...` command above.
