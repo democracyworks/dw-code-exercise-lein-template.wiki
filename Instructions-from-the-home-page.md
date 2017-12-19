@@ -31,7 +31,7 @@ You will get bonus points for:
   * lower-casing the state abbreviation and appending it to `ocd-division/country:us/state:`
   * creating a copy of the state OCD-ID
   * appending `/place:` to it
-  * lower-casing the city value and appending it to that.
+  * lower-casing the city value, replacing spaces with underscores, and appending it to that.
 * Then you should supply both OCD-IDs to your election API request, separated by a comma as shown in the curl example below.
 * Elections can be retrieved from the Democracy Works elections API for a set of district divisions like so:
   * `curl 'https://api.turbovote.org/elections/upcoming?district-divisions=ocd-division/country:us/state:al,ocd-division/country:us/state:al/place:birmingham'`
