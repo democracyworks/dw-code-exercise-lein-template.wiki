@@ -1,51 +1,51 @@
 The following OCD-IDs will return an upcoming election until the dates they are listed under...
 
 1. 2018-05-08
-    1. `ocd-division/country:us/state:nj/place:paterson`
-    1. `ocd-division/country:us/state:nj/place:union_city`
+    1. `ocd-division/country:us/state:fl/place:live_oak`
     1. `ocd-division/country:us/state:in`
-    1. `ocd-division/country:us/state:nj/place:newton`
-    1. `ocd-division/country:us/state:wv`
-    1. `ocd-division/country:us/state:wy/place:pinedale`
     1. `ocd-division/country:us/state:md/place:smithsburg`
-    1. `ocd-division/country:us/state:nj/place:keansburg`
-    1. `ocd-division/country:us/state:oh`
-    1. `ocd-division/country:us/state:nj/place:newark`
-    1. `ocd-division/country:us/state:nj/place:ridgewood`
+    1. `ocd-division/country:us/state:mn/place:eyota`
     1. `ocd-division/country:us/state:nc`
+    1. `ocd-division/country:us/state:nj/place:keansburg`
     1. `ocd-division/country:us/state:nj/place:long_branch`
+    1. `ocd-division/country:us/state:nj/place:newark`
+    1. `ocd-division/country:us/state:nj/place:newton`
+    1. `ocd-division/country:us/state:nj/place:ocean_city`
+    1. `ocd-division/country:us/state:nj/place:paterson`
+    1. `ocd-division/country:us/state:nj/place:ridgewood`
     1. `ocd-division/country:us/state:nj/place:teterboro`
     1. `ocd-division/country:us/state:nj/place:trenton`
-    1. `ocd-division/country:us/state:fl/place:live_oak`
-    1. `ocd-division/country:us/state:mn/place:eyota`
-    1. `ocd-division/country:us/state:nj/place:ocean_city`
+    1. `ocd-division/country:us/state:nj/place:union_city`
+    1. `ocd-division/country:us/state:oh`
+    1. `ocd-division/country:us/state:wv`
+    1. `ocd-division/country:us/state:wy/place:pinedale`
 1. 2018-05-15
-    1. `ocd-division/country:us/state:ne`
-    1. `ocd-division/country:us/state:az/place:winslow`
-    1. `ocd-division/country:us/state:pa`
-    1. `ocd-division/country:us/state:id`
     1. `ocd-division/country:us/state:az/place:queen_creek`
-    1. `ocd-division/country:us/state:or`
     1. `ocd-division/country:us/state:az/place:surprise`
+    1. `ocd-division/country:us/state:az/place:winslow`
+    1. `ocd-division/country:us/state:id`
+    1. `ocd-division/country:us/state:ne`
+    1. `ocd-division/country:us/state:or`
+    1. `ocd-division/country:us/state:pa`
 1. 2018-05-19
     1. `ocd-division/country:us/state:ma/place:norwell`
 1. 2018-05-22
-    1. `ocd-division/country:us/state:ky`
-    1. `ocd-division/country:us/state:ga`
     1. `ocd-division/country:us/state:ar`
+    1. `ocd-division/country:us/state:ga`
+    1. `ocd-division/country:us/state:ky`
 1. 2018-06-05
-    1. `ocd-division/country:us/state:nm`
-    1. `ocd-division/country:us/state:nj`
-    1. `ocd-division/country:us/state:mt`
-    1. `ocd-division/country:us/state:ms`
     1. `ocd-division/country:us/state:al`
-    1. `ocd-division/country:us/state:sd`
-    1. `ocd-division/country:us/state:ia`
     1. `ocd-division/country:us/state:ca`
+    1. `ocd-division/country:us/state:ia`
+    1. `ocd-division/country:us/state:ms`
+    1. `ocd-division/country:us/state:mt`
+    1. `ocd-division/country:us/state:nj`
+    1. `ocd-division/country:us/state:nm`
+    1. `ocd-division/country:us/state:sd`
 1. 2018-06-12
-    1. `ocd-division/country:us/state:nv`
     1. `ocd-division/country:us/state:me`
     1. `ocd-division/country:us/state:nd`
+    1. `ocd-division/country:us/state:nv`
     1. `ocd-division/country:us/state:sc`
     1. `ocd-division/country:us/state:va`
 1. 2018-06-26
