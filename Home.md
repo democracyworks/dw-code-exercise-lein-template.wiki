@@ -4,7 +4,9 @@
 
 To complete this coding exercise:
 
-1. We're assuming you already have `git` installed. But if not, install that.
+1. We're assuming you already have `git` installed. But if not,
+install that. You can find instructions at
+[git-scm.com](https://git-scm.com/)
 1. Install the Clojure project management and build tool
 [Leiningen](https://leiningen.org) (if you haven't already).
     1. On macOS this is most easily accomplished via running `brew install
