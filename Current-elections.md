@@ -1,11 +1,5 @@
 The following OCD-IDs will return an upcoming election until the dates they are listed under...
 
-1. 2018-05-18
-    1. `ocd-division/country:us/state:ma/place:norwell`
-1. 2018-05-21
-    1. `ocd-division/country:us/state:ar`
-    1. `ocd-division/country:us/state:ga`
-    1. `ocd-division/country:us/state:ky`
 1. 2018-06-04
     1. `ocd-division/country:us/state:al`
     1. `ocd-division/country:us/state:ca`
@@ -15,11 +9,36 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:nj`
     1. `ocd-division/country:us/state:nm`
     1. `ocd-division/country:us/state:sd`
+    1. `ocd-division/country:us/state:wv/place:grant_town`
+    1. `ocd-division/country:us/state:wv/place:new_haven`
+    1. `ocd-division/country:us/state:wv/place:ranson`
+    1. `ocd-division/country:us/state:wv/place:shinnston`
+1. 2018-06-06
+    1. `ocd-division/country:us/state:wv/place:paden_city`
 1. 2018-06-11
     1. `ocd-division/country:us/state:me`
     1. `ocd-division/country:us/state:nd`
     1. `ocd-division/country:us/state:nv`
     1. `ocd-division/country:us/state:sc`
     1. `ocd-division/country:us/state:va`
+    1. `ocd-division/country:us/state:wv/place:athens`
+    1. `ocd-division/country:us/state:wv/place:beech_bottom`
+    1. `ocd-division/country:us/state:wv/place:blacksville`
+    1. `ocd-division/country:us/state:wv/place:carpendale`
+    1. `ocd-division/country:us/state:wv/place:chester`
+    1. `ocd-division/country:us/state:wv/place:eleanor`
+    1. `ocd-division/country:us/state:wv/place:franklin`
+    1. `ocd-division/country:us/state:wv/place:hamlin`
+    1. `ocd-division/country:us/state:wv/place:keyser`
+    1. `ocd-division/country:us/state:wv/place:mullens`
+    1. `ocd-division/country:us/state:wv/place:pineville`
+    1. `ocd-division/country:us/state:wv/place:pleasant_valley`
+    1. `ocd-division/country:us/state:wv/place:romney`
+    1. `ocd-division/country:us/state:wv/place:welch`
+    1. `ocd-division/country:us/state:wv/place:west_liberty`
+    1. `ocd-division/country:us/state:wv/place:westover`
 1. 2018-06-25
+    1. `ocd-division/country:us/state:md`
+    1. `ocd-division/country:us/state:ny`
+    1. `ocd-division/country:us/state:ok`
     1. `ocd-division/country:us/state:ut`
