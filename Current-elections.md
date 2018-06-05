@@ -1,18 +1,5 @@
 The following OCD-IDs will return an upcoming election until the dates they are listed under...
 
-1. 2018-06-04
-    1. `ocd-division/country:us/state:al`
-    1. `ocd-division/country:us/state:ca`
-    1. `ocd-division/country:us/state:ia`
-    1. `ocd-division/country:us/state:ms`
-    1. `ocd-division/country:us/state:mt`
-    1. `ocd-division/country:us/state:nj`
-    1. `ocd-division/country:us/state:nm`
-    1. `ocd-division/country:us/state:sd`
-    1. `ocd-division/country:us/state:wv/place:grant_town`
-    1. `ocd-division/country:us/state:wv/place:new_haven`
-    1. `ocd-division/country:us/state:wv/place:ranson`
-    1. `ocd-division/country:us/state:wv/place:shinnston`
 1. 2018-06-06
     1. `ocd-division/country:us/state:wv/place:paden_city`
 1. 2018-06-11
@@ -38,6 +25,7 @@ The following OCD-IDs will return an upcoming election until the dates they are 
     1. `ocd-division/country:us/state:wv/place:west_liberty`
     1. `ocd-division/country:us/state:wv/place:westover`
 1. 2018-06-25
+    1. `ocd-division/country:us/state:co`
     1. `ocd-division/country:us/state:md`
     1. `ocd-division/country:us/state:ny`
     1. `ocd-division/country:us/state:ok`
