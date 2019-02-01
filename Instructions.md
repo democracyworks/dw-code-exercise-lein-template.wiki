@@ -1,4 +1,6 @@
-# Getting started
+# Instructions
+
+## Getting started
 
 Thank you for applying to work at Democracy Works! This coding
 exercise is designed to show off your ability to program web
@@ -34,24 +36,27 @@ You will get bonus points for:
   additional features or other improvements you would make if you had
   more time
 
-# About OCD-IDs
+## About OCD-IDs
 
 OCD-IDs are [Open Civic Data division identifiers][ocd-ids] and they
-look like this (for the state of New Jersey):
-ocd-division/country:us/state:nj
+look like this (for the state of Massachusetts):
+`ocd-division/country:us/state:ma`
 
 A given address can be broken down into several OCD-IDs. For example
-an address in Newark, New Jersey would be associated with the
+an address in Wayland, Massachusetts would be associated with the
 following OCD-IDs:
 
-* ocd-division/country:us
-* ocd-division/country:us/state:nj
-* ocd-division/country:us/state:nj/county:essex
-* ocd-division/country:us/state:nj/place:newark
+* `ocd-division/country:us`
+* `ocd-division/country:us/state:ma`
+* `ocd-division/country:us/state:ma/cd:5`
+* `ocd-division/country:us/state:ma/county:middlesex`
+* `ocd-division/country:us/state:ma/place:wayland`
+* `ocd-division/country:us/state:ma/sldl:13th_middlesex`
+* `ocd-division/country:us/state:ma/sldu:norfolk_bristol_and_middlesex`
 
 Not all of those are derivable from just an address (without running
 it through a standardization and augmentation service). For example,
-just having a random address in Newark doesn't tell us what county it
+just having a random address in Wayland doesn't tell us what county it
 is in. But we can derive a basic set of state and place (i.e. city)
 OCD-IDs that will be a good starting point for this project. This
 entails...
@@ -75,7 +80,7 @@ The response will be in the [EDN format][edn] (commonly used in
 Clojure) by default, but you can request JSON by setting your
 request's Accept header to 'application/json' if you prefer.
 
-# Current elections
+## Current elections
 
 Depending on the time of year and whether it's an odd or even-numbered
 year, the number of elections in the system can vary wildly. We
