@@ -42,7 +42,7 @@ OCD-IDs are [Open Civic Data division identifiers][ocd-ids] and they
 look like this (for the state of Massachusetts):
 `ocd-division/country:us/state:ma`
 
-A given address can be broken down into several OCD-IDs. For example
+A given address can be broken down into several OCD-IDs. For example,
 an address in Wayland, Massachusetts would be associated with the
 following OCD-IDs:
 
@@ -56,8 +56,8 @@ following OCD-IDs:
 
 Not all of those are derivable from just an address (without running
 it through a standardization and augmentation service). For example,
-just having a random address in Wayland doesn't tell us what county it
-is in. But we can derive a basic set of state and place (i.e. city)
+having a random address in Wayland doesn't tell us what county it is
+in. But we can derive a basic set of state and place (i.e. city)
 OCD-IDs that will be a good starting point for this project. This
 entails...
 
