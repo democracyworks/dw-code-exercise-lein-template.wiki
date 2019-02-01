@@ -1,6 +1,4 @@
-# Instructions
-
-## Getting started
+# Getting started
 
 Thank you for applying to work at Democracy Works! This coding
 exercise is designed to show off your ability to program web
@@ -36,7 +34,7 @@ You will get bonus points for:
   additional features or other improvements you would make if you had
   more time
 
-## About OCD-IDs
+# About OCD-IDs
 
 OCD-IDs are [Open Civic Data division identifiers][ocd-ids] and they
 look like this (for the state of Massachusetts):
@@ -80,7 +78,7 @@ The response will be in the [EDN format][edn] (commonly used in
 Clojure) by default, but you can request JSON by setting your
 request's Accept header to 'application/json' if you prefer.
 
-## Current elections
+# Current elections
 
 Depending on the time of year and whether it's an odd or even-numbered
 year, the number of elections in the system can vary wildly. We
