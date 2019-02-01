@@ -67,12 +67,9 @@ entails...
   and appending it to that.
 
 Then you should supply both OCD-IDs to your election API request,
-separated by a comma as shown in the curl example below.
+separated by a comma as shown in the example URL below.
 
-Elections can be retrieved from the Democracy Works elections API for
-a set of district divisions like so:
-
-    curl 'https://api.turbovote.org/elections/upcoming?district-divisions=ocd-division/country:us/state:ma,ocd-division/country:us/state:ma/place:wayland'
+    https://api.turbovote.org/elections/upcoming?district-divisions=ocd-division/country:us/state:ma,ocd-division/country:us/state:ma/place:wayland
 
 The response will be in the [EDN format][edn] (commonly used in
 Clojure) by default, but you can request JSON by setting your
