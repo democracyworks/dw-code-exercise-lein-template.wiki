@@ -29,10 +29,8 @@ You will get bonus points for:
 
 * Documenting your code
 * Adding tests for your code
-* Standardizing and/or augmenting the address data to derive more OCD
-  division IDs (e.g. county and legislative districts) Noting
-  additional features or other improvements you would make if you had
-  more time
+* Noting additional features or other improvements you would make if
+  you had more time
 
 # About OCD-IDs
 
